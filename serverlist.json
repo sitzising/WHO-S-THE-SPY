@@ -3,7 +3,7 @@
   "game_id": "who_is_the_spy",
   "game_name": "WHO'S THE SPY?",
   "protocol_version": 1,
-  "updated_at": "2026-12-01T03:40:00Z",
+  "updated_at": "2026-12-01T03:42:00Z",
   "base_url": "https://wts-master-directory.dour-venom.workers.dev",
   "paths": {
     "api": "/api/v1",
@@ -28,7 +28,9 @@
   "public_transport": "websocket",
   "public_transport_enabled": false,
   "lan_transport": "enet",
-  "master_fallback_urls": ["http://127.0.0.1:8080"],
+  "master_fallback_urls": [
+    "http://127.0.0.1:8080"
+  ],
   "master_server": {
     "base_url": "https://wts-master-directory.dour-venom.workers.dev",
     "api_prefix": "/master/v1",
@@ -50,7 +52,9 @@
     "show_offline_servers": false,
     "allow_favorite_servers": true
   },
-  "official_server_ids": ["official_asia_01"],
+  "official_server_ids": [
+    "official_asia_01"
+  ],
   "official_servers": [
     {
       "id": "official_asia_01",
@@ -64,7 +68,10 @@
       "status": "waiting_lobby",
       "game_phase": "waiting_lobby",
       "map": "station_alpha",
-      "players": { "current": 0, "maximum": 8 },
+      "players": {
+        "current": 0,
+        "maximum": 8
+      },
       "joinable": false,
       "connectivity": "offline",
       "game_version": "0.1.0-wts",
@@ -74,28 +81,50 @@
   "categories": [
     {
       "id": "official",
-      "name": { "zh-CN": "瀹樻柟鏈嶅姟鍣?, "zh-TW": "瀹樻柟浼烘湇鍣?, "en": "Official Servers" },
+      "name": {
+        "zh-CN": "官方服务器",
+        "zh-TW": "官方伺服器",
+        "en": "Official Servers"
+      },
       "enabled": true,
       "verified_only": true
     },
     {
       "id": "player_hosted",
-      "name": { "zh-CN": "鐜╁涓绘満", "zh-TW": "鐜╁涓绘", "en": "Player Hosted" },
+      "name": {
+        "zh-CN": "玩家主机",
+        "zh-TW": "玩家主機",
+        "en": "Player Hosted"
+      },
       "enabled": true,
       "verified_only": false
     },
     {
       "id": "community",
-      "name": { "zh-CN": "绀惧尯鏈嶅姟鍣?, "zh-TW": "绀剧兢浼烘湇鍣?, "en": "Community Servers" },
+      "name": {
+        "zh-CN": "社区服务器",
+        "zh-TW": "社群伺服器",
+        "en": "Community Servers"
+      },
       "enabled": true,
       "verified_only": false
     },
     {
       "id": "lan",
-      "name": { "zh-CN": "灞€鍩熺綉", "zh-TW": "鍗€鍩熺恫璺?, "en": "LAN Servers" },
+      "name": {
+        "zh-CN": "局域网",
+        "zh-TW": "區域網路",
+        "en": "LAN Servers"
+      },
       "enabled": true,
       "verified_only": false
     }
   ],
-  "regions": ["asia", "north_america", "south_america", "europe", "oceania"]
+  "regions": [
+    "asia",
+    "north_america",
+    "south_america",
+    "europe",
+    "oceania"
+  ]
 }
