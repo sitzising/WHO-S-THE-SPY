@@ -1,1 +1,24 @@
-
+{
+  "schema_version": 1,
+  "game_id": "who_is_the_spy",
+  "game_name": "WHO'S THE SPY?",
+  "protocol_version": 1,
+  "network": {
+    "base_url": "https://whosthespy-api.tuxiaoling.cn",
+    "api_base": "/api/v1",
+    "master_base": "/master/v1",
+    "match_base": "/match/v1",
+    "websocket_url": "wss://whosthespy-api.tuxiaoling.cn/connect",
+    "health_endpoint": "/health"
+  },
+  "transport": {
+    "public": "websocket",
+    "security": "wss",
+    "lan": "enet"
+  },
+  "settings": {
+    "heartbeat_seconds": 20,
+    "reconnect_enabled": true,
+    "request_timeout_seconds": 10
+  }
+}
