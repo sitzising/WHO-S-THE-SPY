@@ -82,8 +82,8 @@
     {
       "id": "official",
       "name": {
-        "zh-CN": "官方服务器",
-        "zh-TW": "官方伺服器",
+        "zh-CN": "\u5b98\u65b9\u670d\u52a1\u5668",
+        "zh-TW": "\u5b98\u65b9\u4f3a\u670d\u5668",
         "en": "Official Servers"
       },
       "enabled": true,
@@ -92,8 +92,8 @@
     {
       "id": "player_hosted",
       "name": {
-        "zh-CN": "玩家主机",
-        "zh-TW": "玩家主機",
+        "zh-CN": "\u73a9\u5bb6\u4e3b\u673a",
+        "zh-TW": "\u73a9\u5bb6\u4e3b\u6a5f",
         "en": "Player Hosted"
       },
       "enabled": true,
@@ -102,8 +102,8 @@
     {
       "id": "community",
       "name": {
-        "zh-CN": "社区服务器",
-        "zh-TW": "社群伺服器",
+        "zh-CN": "\u793e\u533a\u670d\u52a1\u5668",
+        "zh-TW": "\u793e\u7fa4\u4f3a\u670d\u5668",
         "en": "Community Servers"
       },
       "enabled": true,
@@ -112,8 +112,8 @@
     {
       "id": "lan",
       "name": {
-        "zh-CN": "局域网",
-        "zh-TW": "區域網路",
+        "zh-CN": "\u5c40\u57df\u7f51",
+        "zh-TW": "\u5340\u57df\u7db2\u8def",
         "en": "LAN Servers"
       },
       "enabled": true,
