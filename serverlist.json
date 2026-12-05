@@ -3,13 +3,15 @@
   "game_id": "who_is_the_spy",
   "game_name": "WHO'S THE SPY?",
   "protocol_version": 1,
-  "updated_at": "2026-12-01T03:42:00Z",
+  "updated_at": "2026-12-05T07:30:00Z",
   "base_url": "https://wts-master-directory.dour-venom.workers.dev",
   "paths": {
     "api": "/api/v1",
     "master": "/master/v1",
     "match": "/match/v1",
     "connect": "/connect",
+    "relay": "/relay",
+    "hybrid": "/hybrid",
     "health": "/health"
   },
   "network": {
@@ -18,8 +20,11 @@
     "master_base": "/master/v1",
     "match_base": "/match/v1",
     "websocket_url": "wss://whosthespy-api.tuxiaoling.cn/connect",
+    "relay_url": "wss://whosthespy-api.tuxiaoling.cn/relay",
+    "hybrid_url": "wss://whosthespy-api.tuxiaoling.cn/hybrid",
     "health_endpoint": "/health"
   },
+  "relay_url": "wss://whosthespy-api.tuxiaoling.cn/relay",
   "transport": {
     "public": "websocket",
     "security": "wss",
@@ -29,7 +34,7 @@
   "public_transport_enabled": false,
   "lan_transport": "enet",
   "master_fallback_urls": [
-    "http://127.0.0.1:8080"
+    "https://wts-master-directory.dour-venom.workers.dev"
   ],
   "master_server": {
     "base_url": "https://wts-master-directory.dour-venom.workers.dev",
@@ -53,7 +58,8 @@
     "allow_favorite_servers": true
   },
   "official_server_ids": [
-    "official_asia_01"
+    "official_asia_01",
+    "hybrid_public_01"
   ],
   "official_servers": [
     {
@@ -74,6 +80,29 @@
       },
       "joinable": false,
       "connectivity": "offline",
+      "game_version": "0.1.0-wts",
+      "protocol_version": 1
+    },
+    {
+      "id": "hybrid_public_01",
+      "name": "Hybrid Public 01",
+      "type": "official",
+      "verified": true,
+      "region": "asia",
+      "country": "CN",
+      "host": "whosthespy-api.tuxiaoling.cn",
+      "port": 443,
+      "status": "waiting_lobby",
+      "game_phase": "waiting_lobby",
+      "map": "station_alpha",
+      "players": {
+        "current": 0,
+        "maximum": 8
+      },
+      "joinable": false,
+      "connectivity": "offline",
+      "join_mode": "websocket",
+      "connect_url": "wss://whosthespy-api.tuxiaoling.cn/hybrid",
       "game_version": "0.1.0-wts",
       "protocol_version": 1
     }
